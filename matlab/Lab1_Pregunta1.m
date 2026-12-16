@@ -47,7 +47,7 @@ y_total_teo = 2 - 4 * exp(-t) .* cos(2*t);
 %% 4. Gráficos Comparativos (Numérico vs. Teórico)
 figure('Name', 'Pregunta 1: Comparación Analítica vs. Numérica', 'Color', 'w', 'Position', [100, 100, 800, 750]);
 
-% --- Gráfico 1: RENC ---
+% Gráfico RENC
 subplot(3, 1, 1);
 plot(t, y_renc_num, 'b-', 'LineWidth', 2); hold on;
 plot(t, y_renc_teo, 'r--', 'LineWidth', 1.5);
@@ -57,7 +57,7 @@ xlabel('Tiempo [s]');
 ylabel('Desviación angular y_{renc}(t)');
 legend('Numérica (MATLAB - initial)', 'Teórica (Analítica)', 'Location', 'northeast');
 
-% --- Gráfico 2: RESC ---
+% Gráfico RESC
 subplot(3, 1, 2);
 plot(t, y_resc_num, 'b-', 'LineWidth', 2); hold on;
 plot(t, y_resc_teo, 'r--', 'LineWidth', 1.5);
@@ -67,7 +67,7 @@ xlabel('Tiempo [s]');
 ylabel('Desviación angular y_{resc}(t)');
 legend('Numérica (MATLAB - step)', 'Teórica (Analítica)', 'Location', 'southeast');
 
-% --- Gráfico 3: Respuesta Total ---
+% Gráfico de Respuesta Total
 subplot(3, 1, 3);
 plot(t, y_total_num, 'k-', 'LineWidth', 2); hold on;
 plot(t, y_total_teo, 'g--', 'LineWidth', 1.5);
